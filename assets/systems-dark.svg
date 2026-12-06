@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="systems-dark-title systems-dark-desc" shape-rendering="geometricPrecision">
+  <title id="systems-dark-title">Capability map — from signal to action</title>
+  <desc id="systems-dark-desc">UAS and aerial systems; YOLO vision and edge inference; applied AI and local models.</desc>
+  <text x="0" y="18" fill="#9AA69D" font-size="11" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1.8">CAPABILITY MAP / FROM SIGNAL TO ACTION</text>
+  <line x1="0" y1="36" x2="1200" y2="36" stroke="#334239" stroke-width="1"/>
+  <line x1="400" y1="58" x2="400" y2="255" stroke="#334239" stroke-width="1"/>
+  <line x1="800" y1="58" x2="800" y2="255" stroke="#334239" stroke-width="1"/>
+  <text x="0" y="69" fill="#FF7954" font-size="12" font-weight="700" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1">01</text>
+  <text x="39" y="69" fill="#ECF1EA" font-size="18" font-weight="680" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif" letter-spacing="0.2">UAS &amp; AERIAL SYSTEMS</text>
+  <rect x="0" y="87" width="30" height="3" fill="#77BFAE"/>
+  <line x1="0" y1="119" x2="10" y2="119" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="22" y="124" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Flight control software</text>
+  <line x1="0" y1="153" x2="10" y2="153" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="22" y="158" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">BLE / UDP telemetry</text>
+  <line x1="0" y1="187" x2="10" y2="187" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="22" y="192" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">1080p HEVC · PyAV / FFmpeg</text>
+  <line x1="0" y1="221" x2="10" y2="221" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="22" y="226" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Ground-control interfaces</text>
+  <text x="400" y="69" fill="#FF7954" font-size="12" font-weight="700" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1">02</text>
+  <text x="439" y="69" fill="#ECF1EA" font-size="18" font-weight="680" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif" letter-spacing="0.2">VISION &amp; EDGE INFERENCE</text>
+  <rect x="400" y="87" width="30" height="3" fill="#77BFAE"/>
+  <line x1="400" y1="119" x2="410" y2="119" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="422" y="124" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">YOLO detection + segmentation</text>
+  <line x1="400" y1="153" x2="410" y2="153" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="422" y="158" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Custom datasets</text>
+  <line x1="400" y1="187" x2="410" y2="187" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="422" y="192" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Real-time video pipelines</text>
+  <line x1="400" y1="221" x2="410" y2="221" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="422" y="226" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">ONNX / DirectML</text>
+  <text x="800" y="69" fill="#FF7954" font-size="12" font-weight="700" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1">03</text>
+  <text x="839" y="69" fill="#ECF1EA" font-size="18" font-weight="680" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif" letter-spacing="0.2">APPLIED AI &amp; MODELS</text>
+  <rect x="800" y="87" width="30" height="3" fill="#77BFAE"/>
+  <line x1="800" y1="119" x2="810" y2="119" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="822" y="124" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Local-first LLMs</text>
+  <line x1="800" y1="153" x2="810" y2="153" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="822" y="158" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Autonomous agent workflows</text>
+  <line x1="800" y1="187" x2="810" y2="187" stroke="#FF7954" stroke-width="1.5"/>
+  <text x="822" y="192" fill="#9AA69D" font-size="16" font-weight="430" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Inference pipelines</text>
+</svg>

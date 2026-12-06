@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="banner-light-title banner-light-desc" shape-rendering="geometricPrecision">
+  <title id="banner-light-title">José Castillo — software, AI and autonomy</title>
+  <desc id="banner-light-desc">Generalist software and AI engineer in Spain. EASA/AESA UAS pilot, A1/A3. Building systems that sense, decide and fly.</desc>
+  <rect width="1200" height="360" fill="#F3F2ED"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" fill="none" stroke="#C9D0C7"/>
+  <text x="64" y="59" fill="#347568" font-size="12" font-weight="650" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="2.2">SOFTWARE / AI / AUTONOMY</text>
+  <rect x="64" y="82" width="42" height="4" fill="#D95530"/>
+  <text x="62" y="157" fill="#17201B" font-size="64" font-weight="680" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif" letter-spacing="-1.8">José Castillo</text>
+  <text x="64" y="201" fill="#17201B" font-size="25" font-weight="450" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Generalist software &amp; AI engineer</text>
+  <text x="64" y="239" fill="#5C6860" font-size="18" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Arial, sans-serif">Building systems that sense, decide and fly.</text>
+  <line x1="64" y1="275" x2="662" y2="275" stroke="#C9D0C7" stroke-width="1"/>
+  <circle cx="69" cy="309" r="4" fill="#D95530"/>
+  <text x="84" y="314" fill="#17201B" font-size="12" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1.1">SPAIN</text>
+  <line x1="161" y1="298" x2="161" y2="315" stroke="#C9D0C7" stroke-width="1"/>
+  <text x="180" y="314" fill="#5C6860" font-size="12" font-weight="500" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.45">EASA / AESA UAS PILOT (A1/A3)</text>
+  <rect x="724" y="36" width="420" height="288" fill="#E8ECE5" stroke="#C9D0C7"/>
+  <text x="750" y="65" fill="#5C6860" font-size="11" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1.35">AUTONOMY / LOOP</text>
+  <text x="1117" y="65" fill="#5C6860" font-size="11" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" text-anchor="end">01—03</text>
+  <path d="M747 94h6M750 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M747 142h6M750 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M747 190h6M750 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M747 238h6M750 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M747 286h6M750 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M795 94h6M798 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M795 142h6M798 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M795 190h6M798 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M795 238h6M798 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M795 286h6M798 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M843 94h6M846 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M843 142h6M846 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M843 190h6M846 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M843 238h6M846 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M843 286h6M846 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M891 94h6M894 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M891 142h6M894 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M891 190h6M894 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M891 238h6M894 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M891 286h6M894 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M939 94h6M942 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M939 142h6M942 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M939 190h6M942 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M939 238h6M942 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M939 286h6M942 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M987 94h6M990 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M987 142h6M990 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M987 190h6M990 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M987 238h6M990 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M987 286h6M990 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1035 94h6M1038 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1035 142h6M1038 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1035 190h6M1038 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1035 238h6M1038 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1035 286h6M1038 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1083 94h6M1086 91v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1083 142h6M1086 139v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1083 190h6M1086 187v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1083 238h6M1086 235v6" stroke="#D8DED5" stroke-width="1"/>
+  <path d="M1083 286h6M1086 283v6" stroke="#D8DED5" stroke-width="1"/>
+  <circle cx="942" cy="184" r="100" fill="none" stroke="#C9D0C7" stroke-width="1"/>
+  <circle cx="942" cy="184" r="69" fill="none" stroke="#C9D0C7" stroke-width="1"/>
+  <line x1="942" y1="91" x2="942" y2="278" stroke="#C9D0C7" stroke-width="1" opacity="0.7"/>
+  <line x1="849" y1="184" x2="1035" y2="184" stroke="#C9D0C7" stroke-width="1" opacity="0.7"/>
+  <path d="M762 253 C823 252 819 111 884 139 S980 267 1109 105" fill="none" stroke="#347568" stroke-width="2" stroke-dasharray="5 7"/>
+  <circle cx="770" cy="248" r="5" fill="#E8ECE5" stroke="#347568" stroke-width="2"/>
+  <circle cx="1089" cy="126" r="5" fill="#D95530"/>
+  <path d="M893 151v-17h17 M974 134h17v17 M991 201v17h-17 M910 218h-17v-17" fill="none" stroke="#17201B" stroke-width="2"/>
+  <circle cx="942" cy="184" r="31" fill="#F3F2ED" stroke="#D95530" stroke-width="1.5"/>
+  <text x="942" y="191" fill="#17201B" font-size="21" font-weight="700" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1" text-anchor="middle">JC</text>
+  <rect x="757" y="278" width="90" height="25" fill="#F3F2ED" stroke="#C9D0C7"/>
+  <text x="802" y="295" fill="#17201B" font-size="10" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1" text-anchor="middle">SENSE</text>
+  <path d="M847 290h34m-5-4 5 4-5 4" fill="none" stroke="#5C6860"/>
+  <rect x="881" y="278" width="94" height="25" fill="#F3F2ED" stroke="#C9D0C7"/>
+  <text x="928" y="295" fill="#17201B" font-size="10" font-weight="600" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="1" text-anchor="middle">DECIDE</text>
+  <path d="M975 290h34m-5-4 5 4-5 4" fill="none" stroke="#5C6860"/>
+  <rect x="1009" y="278" width="105" height="25" fill="#F3F2ED" stroke="#C9D0C7"/>
+  <text x="1061" y="295" fill="#D95530" font-size="10" font-weight="650" font-family="&#x27;SFMono-Regular&#x27;, Consolas, &#x27;Liberation Mono&#x27;, monospace" letter-spacing="0.8" text-anchor="middle">ACT / FLY</text>
+</svg>
