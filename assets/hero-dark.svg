@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">José Castillo (@josete734) — UAS &amp; Systems Engineering</title>
+  <desc id="hero-desc">Flight software, aerial computer vision and full-stack systems. EASA A1/A3 certified UAS pilot based in Spain.</desc>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="275" rx="12"/>
+    </clipPath>
+    <pattern id="dot-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.8" fill="#303A4A" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .spin-cw { animation: spinCW 11s linear infinite; }
+    .spin-ccw { animation: spinCCW 11s linear infinite; }
+    .pulse { animation: statusPulse 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .spin-cw, .spin-ccw, .pulse { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="880" height="276" fill="#0D1117"/>
+
+    <!-- Top instrument strip -->
+    <rect x="0" y="0" width="880" height="34" fill="#121821"/>
+    <line x1="0" y1="34" x2="880" y2="34" stroke="#262E3A" stroke-width="1"/>
+
+    <text x="32" y="21" class="mono" font-size="10.5" letter-spacing="1.2" fill="#7D8694">
+      <tspan fill="#FF621F" font-weight="600">01</tspan> // UAS &amp; SYSTEMS ENGINEERING
+    </text>
+
+    <circle cx="696" cy="17" r="3.2" fill="#22C55E" class="pulse"/>
+    <text x="848" y="21" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.1" fill="#7D8694">EASA A1/A3 · SPAIN</text>
+
+    <!-- Right blueprint panel background -->
+    <rect x="576" y="34" width="304" height="242" fill="url(#dot-grid)"/>
+    <line x1="576" y1="34" x2="576" y2="276" stroke="#262E3A" stroke-width="1"/>
+
+    <!-- Subtle registration ticks on blueprint pane -->
+    <path d="M588 52V46H594 M862 46H868V52 M588 258V264H594 M862 264H868V258"
+          fill="none" stroke="#525C6B" stroke-width="0.9" opacity="0.6"/>
+    <text x="598" y="55" class="mono" font-size="8.5" letter-spacing="1" fill="#525C6B">TOP VIEW</text>
+    <text x="858" y="55" text-anchor="end" class="mono" font-size="8.5" letter-spacing="1" fill="#525C6B">CW / CCW</text>
+
+    <!-- Quadcopter CAD schematic -->
+    <line x1="728.0" y1="63.0" x2="728.0" y2="247.0" stroke="#525C6B" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.5"/>
+    <line x1="632.0" y1="155.0" x2="824.0" y2="155.0" stroke="#525C6B" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.5"/>
+    <path d="M 728.0 133.0 L 704.0 81.0 A 57 57 0 0 1 752.0 81.0 Z" fill="#FF621F" fill-opacity="0.08"/>
+    <line x1="728.0" y1="133.0" x2="704.0" y2="81.0" stroke="#FF621F" stroke-width="0.9" stroke-dasharray="2 2.5" opacity="0.65"/>
+    <line x1="728.0" y1="133.0" x2="752.0" y2="81.0" stroke="#FF621F" stroke-width="0.9" stroke-dasharray="2 2.5" opacity="0.65"/>
+    <polygon points="728.0,71.0 724.4,77.5 731.6,77.5" fill="#FF621F"/>
+    <line x1="718.5" y1="141.8" x2="687.4" y2="110.8" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="714.8" y1="145.5" x2="683.8" y2="114.4" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="741.2" y1="145.5" x2="772.2" y2="114.4" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="737.5" y1="141.8" x2="768.6" y2="110.8" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="714.8" y1="164.5" x2="683.8" y2="195.6" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="718.5" y1="168.2" x2="687.4" y2="199.2" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="737.5" y1="168.2" x2="768.6" y2="199.2" stroke="#7D8694" stroke-width="1.15"/>
+    <line x1="741.2" y1="164.5" x2="772.2" y2="195.6" stroke="#7D8694" stroke-width="1.15"/>
+    <circle cx="681.0" cy="108.0" r="31.5" fill="#0D1117" fill-opacity="0.72" stroke="#3B4657" stroke-width="1.2"/>
+    <circle cx="681.0" cy="108.0" r="28.2" fill="none" stroke="#262E3A" stroke-width="0.75"/>
+    <g class="spin-cw" style="transform-origin: 681.0px 108.0px"><circle cx="681.0" cy="108.0" r="23.5" fill="none" stroke="#7D8694" stroke-width="0.9" stroke-dasharray="14 9 5 9" opacity="0.45"/><line x1="660.0" y1="108.0" x2="702.0" y2="108.0" stroke="#B4BCC8" stroke-width="1.25" stroke-linecap="round" opacity="0.45"/><line x1="681.0" y1="87.0" x2="681.0" y2="129.0" stroke="#7D8694" stroke-width="0.75" stroke-linecap="round" opacity="0.22"/></g>
+    <circle cx="681.0" cy="108.0" r="5.6" fill="#121821" stroke="#F4F4F5" stroke-width="1.35"/>
+    <circle cx="681.0" cy="108.0" r="1.7" fill="#FF621F"/>
+    <circle cx="775.0" cy="108.0" r="31.5" fill="#0D1117" fill-opacity="0.72" stroke="#3B4657" stroke-width="1.2"/>
+    <circle cx="775.0" cy="108.0" r="28.2" fill="none" stroke="#262E3A" stroke-width="0.75"/>
+    <g class="spin-ccw" style="transform-origin: 775.0px 108.0px"><circle cx="775.0" cy="108.0" r="23.5" fill="none" stroke="#7D8694" stroke-width="0.9" stroke-dasharray="14 9 5 9" opacity="0.45"/><line x1="754.0" y1="108.0" x2="796.0" y2="108.0" stroke="#B4BCC8" stroke-width="1.25" stroke-linecap="round" opacity="0.45"/><line x1="775.0" y1="87.0" x2="775.0" y2="129.0" stroke="#7D8694" stroke-width="0.75" stroke-linecap="round" opacity="0.22"/></g>
+    <circle cx="775.0" cy="108.0" r="5.6" fill="#121821" stroke="#F4F4F5" stroke-width="1.35"/>
+    <circle cx="775.0" cy="108.0" r="1.7" fill="#FF621F"/>
+    <circle cx="681.0" cy="202.0" r="31.5" fill="#0D1117" fill-opacity="0.72" stroke="#3B4657" stroke-width="1.2"/>
+    <circle cx="681.0" cy="202.0" r="28.2" fill="none" stroke="#262E3A" stroke-width="0.75"/>
+    <g class="spin-ccw" style="transform-origin: 681.0px 202.0px"><circle cx="681.0" cy="202.0" r="23.5" fill="none" stroke="#7D8694" stroke-width="0.9" stroke-dasharray="14 9 5 9" opacity="0.45"/><line x1="660.0" y1="202.0" x2="702.0" y2="202.0" stroke="#B4BCC8" stroke-width="1.25" stroke-linecap="round" opacity="0.45"/><line x1="681.0" y1="181.0" x2="681.0" y2="223.0" stroke="#7D8694" stroke-width="0.75" stroke-linecap="round" opacity="0.22"/></g>
+    <circle cx="681.0" cy="202.0" r="5.6" fill="#121821" stroke="#F4F4F5" stroke-width="1.35"/>
+    <circle cx="681.0" cy="202.0" r="1.7" fill="#F4F4F5"/>
+    <circle cx="775.0" cy="202.0" r="31.5" fill="#0D1117" fill-opacity="0.72" stroke="#3B4657" stroke-width="1.2"/>
+    <circle cx="775.0" cy="202.0" r="28.2" fill="none" stroke="#262E3A" stroke-width="0.75"/>
+    <g class="spin-cw" style="transform-origin: 775.0px 202.0px"><circle cx="775.0" cy="202.0" r="23.5" fill="none" stroke="#7D8694" stroke-width="0.9" stroke-dasharray="14 9 5 9" opacity="0.45"/><line x1="754.0" y1="202.0" x2="796.0" y2="202.0" stroke="#B4BCC8" stroke-width="1.25" stroke-linecap="round" opacity="0.45"/><line x1="775.0" y1="181.0" x2="775.0" y2="223.0" stroke="#7D8694" stroke-width="0.75" stroke-linecap="round" opacity="0.22"/></g>
+    <circle cx="775.0" cy="202.0" r="5.6" fill="#121821" stroke="#F4F4F5" stroke-width="1.35"/>
+    <circle cx="775.0" cy="202.0" r="1.7" fill="#F4F4F5"/>
+    <rect x="714.0" y="133.0" width="28" height="44" rx="8" fill="#0D1117" stroke="#F4F4F5" stroke-width="1.5"/>
+    <rect x="719.0" y="144.0" width="18" height="26" rx="3.5" fill="#121821" stroke="#3B4657" stroke-width="1"/>
+    <rect x="721.5" y="129.5" width="13" height="6" rx="2" fill="#121821" stroke="#F4F4F5" stroke-width="1.2"/>
+    <circle cx="728.0" cy="132.5" r="2.0" fill="#FF621F"/>
+    <circle cx="728.0" cy="157.0" r="3.4" fill="none" stroke="#7D8694" stroke-width="0.9"/>
+    <circle cx="728.0" cy="157.0" r="1.1" fill="#F4F4F5"/>
+    <line x1="681.0" y1="245.0" x2="775.0" y2="245.0" stroke="#525C6B" stroke-width="0.8"/>
+    <line x1="681.0" y1="241.5" x2="681.0" y2="248.5" stroke="#525C6B" stroke-width="0.8"/>
+    <line x1="775.0" y1="241.5" x2="775.0" y2="248.5" stroke="#525C6B" stroke-width="0.8"/>
+    <rect x="699.0" y="239.0" width="58" height="12" fill="#0D1117"/>
+    <text x="728.0" y="248.0" text-anchor="middle" class="mono" font-size="8.5" fill="#525C6B" letter-spacing="0.8">X-FRAME</text>
+
+    <!-- Left typography pane -->
+    <text x="32" y="72" class="mono" font-size="11" letter-spacing="0.9" fill="#7D8694">
+      @josete734 <tspan fill="#3B4657">·</tspan> <tspan fill="#FF621F" font-weight="600">DRONE &amp; SOFTWARE ENGINEER</tspan>
+    </text>
+
+    <text x="32" y="122" class="sans" font-size="42" font-weight="700" letter-spacing="-1.4" fill="#F4F4F5">José Castillo</text>
+
+    <text x="32" y="154" class="sans" font-size="14.5" font-weight="500" fill="#B4BCC8">Flight software, aerial computer vision &amp; full-stack systems.</text>
+    <text x="32" y="177" class="sans" font-size="12.5" font-weight="400" fill="#7D8694">ES · Software de vuelo, visión aérea y sistemas generalistas.</text>
+
+    <!-- Spec strip divider -->
+    <line x1="32" y1="204" x2="544" y2="204" stroke="#262E3A" stroke-width="1"/>
+
+    <!-- Spec column 1 -->
+    <text x="32" y="226" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7D8694">FOCUS</text>
+    <text x="32" y="247" class="sans" font-size="13" font-weight="600" fill="#F4F4F5">UAS · CV · Full-Stack</text>
+
+    <line x1="200" y1="217" x2="200" y2="253" stroke="#262E3A" stroke-width="1"/>
+
+    <!-- Spec column 2 -->
+    <text x="218" y="226" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7D8694">ACTIVE BUILD</text>
+    <text x="218" y="247" class="sans" font-size="13" font-weight="600" fill="#F4F4F5">Cometa (DJI Neo)</text>
+
+    <line x1="382" y1="217" x2="382" y2="253" stroke="#262E3A" stroke-width="1"/>
+
+    <!-- Spec column 3 -->
+    <text x="400" y="226" class="mono" font-size="9.5" letter-spacing="1.1" fill="#7D8694">LICENSE</text>
+    <text x="400" y="247" class="sans" font-size="13" font-weight="600" fill="#F4F4F5">AESA UAS A1/A3</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="879" height="275" rx="12" fill="none" stroke="#262E3A" stroke-width="1"/>
+</svg>
