@@ -10,7 +10,7 @@ I build across the stack, from flight-control software and live video to real-ti
 
 ## What I'm building
 
-**Cometa** — a universal drone cockpit in Rust. DJI Neo (field-verified), Betaflight/MSP and MAVLink drivers, a live 1080p30 HUD, and an on-board detection loop with an integrated flight copilot LLM. GPL-3.0, Windows.
+**[Cometa](https://github.com/josete734/cometa)** — a universal drone cockpit in Rust. DJI Neo (field-verified), Betaflight/MSP and MAVLink drivers, a live 1080p30 HUD, and an on-board detection loop with an integrated flight copilot LLM. GPL-3.0, Windows/macOS/Linux.
 
 **Subvencióname** — a search engine for every Spanish public grant and tender: the whole official catalogue indexed in real time, matched to each company with AI and handed off to the specialist that files it.
 
