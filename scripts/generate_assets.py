@@ -195,7 +195,7 @@ def render_banner(mode: str, p: dict[str, str], shaper: VectorTextRenderer) -> s
     ]
 
     kicker_svg, _ = shaper.render(
-        "DET_CASTILLO / CAMP DE TARRAGONA",
+        "OPEN TO ROLES & COLLABORATION / EU · REMOTE",
         x=76,
         y=58.5,
         size=13,
@@ -282,7 +282,7 @@ def render_banner(mode: str, p: dict[str, str], shaper: VectorTextRenderer) -> s
         f'viewBox="0 0 {w} {h}" role="img" aria-labelledby="banner-{mode}-title banner-{mode}-desc" '
         f'shape-rendering="geometricPrecision">\n'
         f'  <title id="banner-{mode}-title">José Castillo — Software Engineer and UAS Pilot</title>\n'
-        f'  <desc id="banner-{mode}-desc">det_castillo, Camp de Tarragona. Software Engineer, UAS Pilot (A1/A3, A2). josecastillo.org.</desc>\n  '
+        f'  <desc id="banner-{mode}-desc">Open to roles and collaboration, EU remote. Software Engineer, UAS Pilot (A1/A3, A2). josecastillo.org.</desc>\n  '
         + "\n  ".join(parts)
         + "\n</svg>\n"
     )
